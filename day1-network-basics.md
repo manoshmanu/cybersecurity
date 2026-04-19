@@ -3,6 +3,7 @@ NETWORKING
 Networking is the process of connecting computers, servers, and other devices to
 share information and resources (like files, internet, or printers).
 
+
 How It Works
 When you send data (such as opening a website or sharing a file), the data is
 broken into packets and travels through various network devices (routers,
