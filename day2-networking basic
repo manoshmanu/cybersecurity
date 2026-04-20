@@ -1,0 +1,54 @@
+TYPES OF NETWORKS
+
+PAN(PERSONAL AREA NETWORK)
+It is a type of network designed to connect devices within a short range,
+typically within a distance of one person. It enables your personal devices, such
+as smartphones, tablets, laptops, and wearables, to communicate and share data.
+PAN offers a network range of 1 to 10 meters from person to device, providing
+communication.
+
+LAN (LOCAL AREA NETWORK)
+A Local Area Network (LAN) is a small-scale network that connects computers
+and devices within a limited area, such as a home, office, or school. It allows
+users to share files, printers, and internet connections efficiently. The two
+important technologies involved in this network are Ethernet and Wi-fi. It
+ranges up to 2km & transmission speed is
+very high with easy maintenance and low
+cost.
+
+CAN (CAMPUS AREA NETWORK)
+CAN is bigger than a LAN but smaller than a MAN. This network covers a limited
+geographical area, that is, it spreads across several buildings within the campus.
+This type of network ensures fast data communication across the entire campus
+while keeping the system secure and internally managed.CAN mainly uses
+Ethernet technology with a range of a few kilometers. For example, a university
+may have separate LANs in different departments, all linked together through a
+CAN.
+
+MAN (METROPOLITAN AREA NETWORK)
+A MAN is larger than a LAN but smaller than a WAN. MANs are often used to
+connect multiple LANs within the same city, allowing institutions, government
+offices, or companies with several branches to communicate effectively. This
+network mainly uses FDDI (Fiber Distributed Data Interface), CDDI(Copper
+Distributed Data Interface), and ATM (Asynchronous Transfer Mode)as the
+technology, with a range from 5km to 50km. Its transmission speed is average. It
+is difficult to maintain, and it comes with a high cost.
+
+WAN (WIDE AREA NETWORK)
+A Wide Area Network (WAN) connects computers and networks across large
+distances, sometimes across countries or continents. The Internet itself is the
+largest example of a WAN. WANs use public transmission systems, satellite links,
+and undersea cables to transfer data over vast distances. Businesses use WANs to
+connect their global offices, ensuring smooth communication and centralized data
+access.They are essential for global connectivity and online communication. It’s a
+group of local area networks that communicate with each other over a range of
+50km.
+
+SAN (STORAGE AREA NETWORK)
+A Storage Area Network (SAN) is a specialised high-speed network that connects
+servers to storage devices (like disk arrays or tape drives). It’s mainly used in data
+centers, cloud infrastructure, and large enterprises where massive data storage and
+fast access are needed. In simple terms, while a LAN connects computers, a SAN
+connects servers to storage.
+A cluster link is a dedicated connection (network link) that connects two or more servers or
+nodes in a cluster so they can communicate and share information.
